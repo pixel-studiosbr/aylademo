@@ -1,0 +1,20 @@
+ayla_demo_01 · bronze · Primeira entrega — Conclua a fase 1.
+ayla_demo_02 · bronze · Ruínas das Cascatas — Conclua a fase 2.
+ayla_demo_03 · bronze · Luz dos cristais — Conclua a fase 3.
+ayla_demo_04 · bronze · Ponte das folhas — Conclua a fase 4.
+ayla_demo_05 · bronze · Labirinto das raízes — Conclua a fase 5.
+ayla_demo_06 · bronze · Sob a tampa — Abra um baú em um save.
+ayla_demo_07 · bronze · A primeira carta — Encontre uma carta do mundo.
+ayla_demo_08 · bronze · Espada em mãos — Derrote 10 inimigos em fases concluídas de uma partida.
+ayla_demo_09 · bronze · Estilo de aventureira — Obtenha um traje.
+ayla_demo_10 · bronze · Novo penteado — Obtenha um penteado.
+ayla_demo_11 · bronze · Três caminhos — Conclua 3 fases diferentes em uma partida.
+ayla_demo_12 · silver · Tesouros escondidos — Abra 2 baús em uma partida.
+ayla_demo_13 · silver · Memórias do vale — Encontre as 2 cartas da demo em uma partida.
+ayla_demo_14 · silver · Guardiã da estrada — Derrote 30 inimigos em fases concluídas de uma partida.
+ayla_demo_15 · silver · Passos seguros — Conclua uma fase sem morrer.
+ayla_demo_16 · silver · Vale explorado — Conclua as 5 fases em uma partida.
+ayla_demo_17 · gold · Sem tropeçar — Conclua 3 fases diferentes sem morrer.
+ayla_demo_18 · gold · Espada do vale — Derrote 60 inimigos em fases concluídas de uma partida.
+ayla_demo_19 · gold · Aventura impecável — Conclua as 5 fases diferentes sem morrer em cada uma.
+ayla_demo_20 · pixel · Lenda da demo — Desbloqueie as outras 19 conquistas.
